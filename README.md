@@ -4,6 +4,8 @@ Client pages for System & Soul, served by GitHub Pages at `training.systemandsou
 
 | Page | Link |
 |---|---|
+| Leader Accelerator (general) | https://training.systemandsoul.com/leader-accelerator/ |
+| Leader Accelerator for Convene | https://training.systemandsoul.com/convene/ |
 | Garcia | https://training.systemandsoul.com/garcia/ |
 | Inglett & Stubbs | https://training.systemandsoul.com/inglett-stubbs/ |
 | Lead on Level assessment | https://training.systemandsoul.com/lead-on-level/ |
